@@ -1,0 +1,142 @@
+.product-detail-page {
+    padding: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.product-info-section {
+    display: flex;
+    gap: 3rem;
+    margin-bottom: 4rem;
+    align-items: flex-start;
+}
+
+.product-image-container {
+    flex: 1;
+    text-align: center;
+}
+
+.product-image-container img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.product-details-container {
+    flex: 2;
+}
+
+.product-title {
+    font-family: 'Bangers', sans-serif;
+    font-size: 2.5rem;
+    color: var(--primary-color);
+    margin: 0 0 1rem 0;
+}
+
+.product-author,
+.product-publisher {
+    margin: 0.5rem 0;
+    font-weight: 700;
+}
+
+.product-price {
+    font-family: 'Roboto', sans-serif;
+    font-size: 2rem;
+    font-weight: 700;
+    color: #333;
+    margin: 1.5rem 0;
+}
+
+.product-description {
+    line-height: 1.7;
+    margin-bottom: 2rem;
+}
+
+.product-actions {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.product-actions label {
+    font-weight: 700;
+}
+
+.product-actions input {
+    width: 60px;
+    padding: 0.5rem;
+    text-align: center;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.add-to-cart-button {
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 700;
+    text-transform: uppercase;
+    transition: background-color 0.2s;
+}
+
+.add-to-cart-button:hover {
+    background-color: #5a9bd6;
+}
+
+.related-products-section {
+    margin-top: 4rem;
+}
+
+.related-products-section h2 {
+    font-family: 'Bangers', sans-serif;
+    font-size: 2rem;
+    color: var(--primary-color);
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.related-products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+}
+
+@media (max-width: 550px) {
+    .product-info-section {
+        flex-direction: column;
+        gap: 2rem;
+    }
+
+    .product-title {
+        font-size: 2rem;
+        text-align: center;
+    }
+
+    .product-details-container {
+        text-align: center;
+    }
+    
+    .product-actions {
+        justify-content: center;
+    }
+}
+
+@media (min-width: 551px) and (max-width: 1100px) {
+    .product-info-section {
+        flex-direction: column;
+        gap: 2rem;
+    }
+
+    .product-details-container {
+        text-align: center;
+    }
+}
+
+@media (min-width: 1101px) {
+    
+}

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro e Login - Otaku Corner</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="main-header">
+        <div class="logo">Otaku Corner</div>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="PáginaBusca.html">Página de Busca</a></li>
+                <li><a href="GradeProdutos.html">Grade de produtos</a></li>
+                <li><a href="PáginaContato.html">Página de contato</a></li>
+                <li><a href="index.html">Página inicial</a></li>
+            </ul>
+        </nav>
+        <div class="header-icons">
+            <input type="text" placeholder="Buscar...">
+            <a href="carrinho.html">🛒</a>
+            <a href="cadastro.html">👤</a>
+        </div>
+    </header>
+
+    <main class="auth-page">
+        <h1 class="page-title">Bem-vindo(a) ao Otaku Corner!</h1>
+        
+        <div class="auth-container">
+            <section class="auth-section register-section">
+                <h2>Crie sua Conta</h2>
+                <form action="#" method="POST" class="auth-form">
+                    <div class="form-group">
+                        <label for="reg-name">Nome Completo:</label>
+                        <input type="text" id="reg-name" name="reg-name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="reg-email">E-mail:</label>
+                        <input type="email" id="reg-email" name="reg-email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="reg-password">Senha:</label>
+                        <input type="password" id="reg-password" name="reg-password" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="reg-password-confirm">Confirme a Senha:</label>
+                        <input type="password" id="reg-password-confirm" name="reg-password-confirm" required>
+                    </div>
+                    <button type="submit" class="auth-button register-button">Cadastrar</button>
+                </form>
+            </section>
+
+            <section class="auth-section login-section">
+                <h2>Já sou Cliente</h2>
+                <form action="#" method="POST" class="auth-form">
+                    <div class="form-group">
+                        <label for="login-email">E-mail:</label>
+                        <input type="email" id="login-email" name="login-email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="login-password">Senha:</label>
+                        <input type="password" id="login-password" name="login-password" required>
+                    </div>
+                    <button type="submit" class="auth-button login-button">Entrar</button>
+                    <a href="#" class="forgot-password">Esqueceu sua senha?</a>
+                </form>
+            </section>
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <p>&copy; 2025 Otaku Corner. Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>

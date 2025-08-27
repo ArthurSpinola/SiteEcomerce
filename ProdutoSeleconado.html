@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Título do Mangá - Otaku Corner</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="main-header">
+        <div class="logo">Otaku Corner</div>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="PáginaBusca.html">Página de Busca</a></li>
+                <li><a href="GradeProdutos.html">Grade de produtos</a></li>
+                <li><a href="PáginaContato.html">Página de contato</a></li>
+                <li><a href="PáginaLogin.html">Página de login</a></li>
+                <li><a href="index.html">Página inicial</a></li>
+            </ul>
+        </nav>
+        <div class="header-icons">
+            <input type="text" placeholder="Buscar...">
+            <a href="carrinho.html">🛒</a>
+            <a href="cadastro.html">👤</a>
+        </div>
+    </header>
+
+    <main class="product-detail-page">
+        <section class="product-info-section">
+            <div class="product-image-container">
+                <img src="placeholder-manga-detalhe.jpg" alt="Capa do Mangá - Título do Mangá">
+            </div>
+
+            <div class="product-details-container">
+                <h1 class="product-title">Título do Mangá Vol. 1</h1>
+                <p class="product-author">**Autor:** Lorem Ipsum</p>
+                <p class="product-publisher">**Editora:** Panini</p>
+                <p class="product-price">R$ 29,90</p>
+                
+                <p class="product-description">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+                </p>
+
+                <div class="product-actions">
+                    <label for="quantity">Quantidade:</label>
+                    <input type="number" id="quantity" name="quantity" value="1" min="1" max="10">
+                    <button class="add-to-cart-button">Adicionar ao Carrinho</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="related-products-section">
+            <h2>Mangás Relacionados</h2>
+            <div class="products-container related-products-grid">
+                <div class="product-item">
+                    <img src="placeholder-relacionado1.jpg" alt="Mangá Relacionado 1">
+                    <h3>Título Relacionado</h3>
+                    <p class="price">R$ 35,50</p>
+                    <a href="#" class="details-button">Detalhes</a>
+                </div>
+                </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <p>&copy; 2025 Otaku Corner. Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>

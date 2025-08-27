@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resultados da Busca - Otaku Corner</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="main-header">
+        <div class="logo">Otaku Corner</div>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="GradeProdutos.html">Grade de produtos</a></li>
+                <li><a href="PáginaContato.html">Página de contato</a></li>
+                <li><a href="PáginaLogin.html">Página de login</a></li>
+                <li><a href="index.html">Página inicial</a></li>
+            </ul>
+        </nav>
+        <div class="header-icons">
+            <input type="text" placeholder="Buscar...">
+            <a href="carrinho.html">🛒</a>
+            <a href="cadastro.html">👤</a>
+        </div>
+    </header>
+
+    <main class="products-page-container">
+        <aside class="filter-sidebar">
+            <h2>Filtros</h2>
+            <div class="filter-group">
+                <h3>Gênero</h3>
+                <label><input type="checkbox"> Shonen</label>
+                <label><input type="checkbox"> Shojo</label>
+                <label><input type="checkbox"> Seinen</label>
+                <label><input type="checkbox"> Fantasia</label>
+                <label><input type="checkbox"> Ação</label>
+            </div>
+            <div class="filter-group">
+                <h3>Preço</h3>
+                <label><input type="checkbox"> Até R$ 25</label>
+                <label><input type="checkbox"> R$ 25 - R$ 50</label>
+                <label><input type="checkbox"> Acima de R$ 50</label>
+            </div>
+            <div class="filter-group">
+                <h3>Editora</h3>
+                <label><input type="checkbox"> Panini</label>
+                <label><input type="checkbox"> JBC</label>
+                <label><input type="checkbox"> NewPOP</label>
+            </div>
+        </aside>
+
+        <section class="products-grid-view">
+            <h1 class="page-title">Resultados para "Naruto"</h1>
+            <div class="products-container">
+                <div class="product-item">
+                    <img src="placeholder-busca1.jpg" alt="Capa do Mangá Naruto Vol. 1">
+                    <h3>Naruto Vol. 1</h3>
+                    <p class="price">R$ 29,90</p>
+                    <a href="produto-detalhe.html" class="details-button">Detalhes</a>
+                </div>
+                <div class="product-item">
+                    <img src="placeholder-busca2.jpg" alt="Capa do Mangá Naruto Vol. 2">
+                    <h3>Naruto Vol. 2</h3>
+                    <p class="price">R$ 29,90</p>
+                    <a href="produto-detalhe.html" class="details-button">Detalhes</a>
+                </div>
+                </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <p>&copy; 2025 Otaku Corner. Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>

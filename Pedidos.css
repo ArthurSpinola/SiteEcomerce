@@ -1,0 +1,76 @@
+.my-orders-page {
+    padding: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.section-title {
+    font-family: 'Bangers', sans-serif;
+    font-size: 2rem;
+    color: var(--primary-color);
+    margin-bottom: 1.5rem;
+    border-bottom: 2px solid var(--secondary-color);
+    padding-bottom: 0.5rem;
+}
+
+.wishlist-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 4rem;
+}
+
+.orders-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    margin-bottom: 4rem;
+}
+
+.order-item {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 1rem;
+    background-color: #f9f9f9;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.order-header {
+    display: flex;
+    justify-content: space-between;
+    font-weight: 700;
+}
+
+.order-details {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.order-details img {
+    width: 80px;
+    height: auto;
+    border-radius: 4px;
+}
+
+.past-order {
+    opacity: 0.7; 
+}
+
+.order-details p {
+    margin: 0;
+}
+
+@media (max-width: 550px) {
+    .order-header {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+
+    .order-details {
+        flex-direction: column;
+        text-align: center;
+    }
+}
